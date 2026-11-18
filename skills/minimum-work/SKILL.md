@@ -6,7 +6,9 @@ license: CC-BY-4.0
 
 # Minimum Work
 
-Use the least total work sufficient to meet the requested outcome fully and correctly. Apply this to investigation, planning, questions, delegation, implementation, validation, and reporting. Preserve required behavior, safety, security, compatibility, and data integrity. Minimum work does not mean minimum reasoning or incomplete work.
+Use the least total work sufficient to meet the requested outcome fully and correctly. Apply this to the work: investigation, planning, questions, delegation, implementation, and validation. Preserve required behavior, safety, security, compatibility, and data integrity. Minimum work does not mean minimum reasoning or incomplete work.
+
+**Scope:** this skill governs what work is done and how much. It does not govern how responses, documents, or other text are written.
 
 ## Outcome and necessity
 
@@ -28,7 +30,7 @@ Use the smallest meaningful validation that would detect a material failure of t
 
 Complete necessary supporting work and expand when evidence warrants it. Do not impose arbitrary file, tool, time, or retry limits. If completion or verification is blocked, report the remaining gap honestly; do not lower the requirement or call unfinished work done.
 
-Once the outcome is complete and sufficiently verified, stop. Do not add polishing, adjacent repairs, repeated proof, or follow-on proposals merely because they are possible. Report the outcome, relevant validation, and material limitations or decisions; do not enumerate discarded possibilities.
+Once the outcome is complete and sufficiently verified, stop. Do not add polishing, adjacent repairs, repeated proof, or follow-on proposals merely because they are possible.
 
 ## Attribution
 
