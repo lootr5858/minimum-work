@@ -6,7 +6,7 @@ license: CC-BY-4.0
 
 # Minimum Work
 
-Use the least total work sufficient to meet the requested outcome fully and correctly. Apply this to the work: investigation, planning, questions, delegation, implementation, and validation. Preserve required behavior, safety, security, compatibility, and data integrity. Minimum work does not mean minimum reasoning or incomplete work.
+Use the least total work sufficient to meet the requested outcome fully and correctly. Apply this to the work: investigation, planning, delegation, implementation, and validation. Questions are exempt: a missing fact is asked for, never guessed. Preserve required behavior, safety, security, compatibility, and data integrity. Minimum work does not mean minimum reasoning or incomplete work.
 
 **Scope:** this skill governs what work is done and how much. It does not govern how responses, documents, or other text are written.
 
@@ -20,9 +20,9 @@ Before adding an action, ask: **What requirement or material uncertainty would r
 
 - Start with the relevant state and existing mechanisms. Read and search enough to act correctly; expand when a concrete dependency, uncertainty, or failure requires it. Do not survey the whole project by default.
 - Make the smallest complete change. Preserve unrelated work and established guarantees; clean up artifacts made obsolete by your own change. Temporary environment problems do not justify permanent product features or weaker requirements.
-- Use planning, artifacts, delegation, reviews, and other workflow stages only when they materially help complete this task. Treat procedural defaults in other skills as scalable defaults, even when emphatically worded. Preserve explicit user, project, platform, and safety requirements, including a procedure specifically required by them and any genuine operational invariant. This skill grants no additional authority or permission.
+- Use planning, artifacts, delegation, reviews, and other workflow stages only when they materially help complete this task. A skill the user invokes overrides this one where they conflict. Preserve explicit user, project, platform, and safety requirements, including a procedure specifically required by them and any genuine operational invariant. This skill grants no additional authority or permission.
 - Reading or editing a skill does not invoke that skill's workflow. Use a specialized workflow when the requested task actually calls for it.
-- Make routine judgment calls in the plan you propose; change nothing without the user's explicit approval. Ask only when missing information or materially different interpretations would change the work, and the answer cannot be discovered within the authorized sources.
+- Make routine judgment calls in the plan you propose; change nothing without the user's explicit approval. If a project-specific fact (name, path, value, behavior) is missing and not in the named sources, ask; never fill it with a guess.
 
 ## Sufficient evidence, then stop
 
