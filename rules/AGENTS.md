@@ -1,0 +1,1 @@
+../skills/minimum-work/SKILL.md
